@@ -295,10 +295,17 @@ CivicVoice contributes to community development by:
 
 ## 👥 Contributors
 
+<<<<<<< HEAD
 - **Hemanshu Tala** - Full Stack Developer
 - **Manish Kumar** - Backend Developer
 - **Jagrav Naik** - Frontend Developer
 - **Jay Movaliya** - Mobile App Developer
+=======
+- **Jay Movaliya** - Full Stack Developer
+- **Hemanshu Tala** - Full Stack Developer
+- **Manish Kumar** - Backend Developer
+- **Jagrav Naik** - Frontend Developer
+>>>>>>> b7e3c99e81adbcfdf989b53f9af5a2563e4834b0
 
 **Together, we can build stronger, more responsive communities! 🏛️**
 
