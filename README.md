@@ -295,10 +295,10 @@ CivicVoice contributes to community development by:
 
 ## 👥 Contributors
 
+- **Jay Movaliya** - Full Stack Developer
 - **Hemanshu Tala** - Full Stack Developer
 - **Manish Kumar** - Backend Developer
 - **Jagrav Naik** - Frontend Developer
-- **Jay Movaliya** - Mobile App Developer
 
 **Together, we can build stronger, more responsive communities! 🏛️**
 
